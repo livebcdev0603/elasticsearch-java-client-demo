@@ -23,6 +23,7 @@ public class Person {
     private String id;
     private String name;
 
+    private GeoPoint location;
     public String getId() {
         return id;
     }
@@ -37,5 +38,13 @@ public class Person {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public GeoPoint getLocation() {
+        return location;
+    }
+
+    public void setLocation(GeoPoint location) {
+        this.location = location;
     }
 }
